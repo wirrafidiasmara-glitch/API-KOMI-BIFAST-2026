@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataFileEntity>
+   <description></description>
+   <name>16. Account Enquiry - Failed - Mandatory Field tidak diisi (Coba semua channel)</name>
+   <tag></tag>
+   <connectionProperties/>
+   <containsHeaders>true</containsHeaders>
+   <csvSeperator></csvSeperator>
+   <dataFileGUID>73154416-65ca-4460-83a0-3f2a60b25082</dataFileGUID>
+   <dataSourceUrl>/Users/wirafidi/git/testing/Data Files/16. Account Enquiry - Failed - Mandatory Field tidak diisi (Coba semua channel).xlsx</dataSourceUrl>
+   <driver>ExcelFile</driver>
+   <isInternalPath>false</isInternalPath>
+   <query></query>
+   <secureUserAccount>false</secureUserAccount>
+   <sheetName>sheet1</sheetName>
+   <usingGlobalDBSetting>false</usingGlobalDBSetting>
+</DataFileEntity>

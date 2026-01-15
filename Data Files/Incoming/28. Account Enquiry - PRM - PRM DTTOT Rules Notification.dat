@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataFileEntity>
+   <description></description>
+   <name>28. Account Enquiry - PRM - PRM DTTOT Rules Notification</name>
+   <tag></tag>
+   <connectionProperties/>
+   <containsHeaders>true</containsHeaders>
+   <csvSeperator></csvSeperator>
+   <dataFileGUID>183d23e3-636d-4aea-b000-6cd0c216a99b</dataFileGUID>
+   <dataSourceUrl>/Users/wirafidi/Documents/AE INCOMING/1. Akun Enquiry - Success Get Data Akun Enquiry.xlsx</dataSourceUrl>
+   <driver>ExcelFile</driver>
+   <isInternalPath>false</isInternalPath>
+   <query></query>
+   <secureUserAccount>false</secureUserAccount>
+   <sheetName>PROXY</sheetName>
+   <usingGlobalDBSetting>false</usingGlobalDBSetting>
+</DataFileEntity>

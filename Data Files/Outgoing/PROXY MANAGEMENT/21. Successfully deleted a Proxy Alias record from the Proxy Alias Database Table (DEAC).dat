@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataFileEntity>
+   <description></description>
+   <name>21. Successfully deleted a Proxy Alias record from the Proxy Alias Database Table (DEAC)</name>
+   <tag></tag>
+   <connectionProperties/>
+   <containsHeaders>true</containsHeaders>
+   <csvSeperator></csvSeperator>
+   <dataFileGUID>7d40a19e-b5f5-46e0-90d2-1cf3f39e06c5</dataFileGUID>
+   <dataSourceUrl>/Users/wirafidi/git/testing/Data Files/21. Account Enquiry - creditedProxyType tidak sesuai dengan ProxyAlias disisi komi.xlsx</dataSourceUrl>
+   <driver>ExcelFile</driver>
+   <isInternalPath>false</isInternalPath>
+   <query></query>
+   <secureUserAccount>false</secureUserAccount>
+   <sheetName>sheet1</sheetName>
+   <usingGlobalDBSetting>false</usingGlobalDBSetting>
+</DataFileEntity>

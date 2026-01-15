@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataFileEntity>
+   <description></description>
+   <name>28. NEWR or PORT - Failed - Mandatory Field tidak diisi (NEWR)</name>
+   <tag></tag>
+   <connectionProperties/>
+   <containsHeaders>true</containsHeaders>
+   <csvSeperator></csvSeperator>
+   <dataFileGUID>c56705e6-7b5a-4420-bd37-9ec488d26f88</dataFileGUID>
+   <dataSourceUrl>/Users/wirafidi/Documents/18. Successfully added a new Proxy Alias record to the Proxy Alias Database Table (NEWR).xlsx</dataSourceUrl>
+   <driver>ExcelFile</driver>
+   <isInternalPath>false</isInternalPath>
+   <query></query>
+   <secureUserAccount>false</secureUserAccount>
+   <sheetName>CT</sheetName>
+   <usingGlobalDBSetting>false</usingGlobalDBSetting>
+</DataFileEntity>
